@@ -1,0 +1,19 @@
+# WiseOwl DAX Tutorials — Learning Notes
+
+This folder contains my practice and notes from the WiseOwl DAX tutorials on YouTube.
+
+## Contents
+- **pbix/** — Power BI files I created while following the videos  
+- **data/** — Sample datasets (if provided)  
+- **notes/** — My short learning notes  
+- **exercises/** — Small practice tasks I completed  
+
+## What I am learning
+- Basic DAX functions  
+- Row context vs filter context  
+- CALCULATE  
+- SUMX and other iterator functions  
+- Time intelligence basics  
+
+## Goal
+Understand DAX step by step and build a strong foundation for Power BI.
